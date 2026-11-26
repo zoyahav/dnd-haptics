@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DND Haptics</string>
+    <string name="service_label">DND Haptics Listener</string>
+    <string name="toggle_label">Auto-toggle haptics with DND</string>
+    <string name="section_status">Live Status</string>
+    <string name="section_permissions">Permissions</string>
+    <string name="section_log">Recent Activity</string>
+    <string name="btn_sync_now">Sync Now</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="btn_clear_log">Clear Log</string>
+    <string name="btn_write_settings">Modify System Settings</string>
+    <string name="btn_notification_access">Notification Access</string>
+    <string name="btn_battery_unrestricted">Unrestricted Battery</string>
+</resources>
